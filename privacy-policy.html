@@ -102,7 +102,7 @@
 
   <div class="header">
     <h1>GridPatch – Privacy Policy</h1>
-    <p class="meta">Effective Date: March 24, 2026 &nbsp;|&nbsp; Developer: KK StudioX</p>
+    <p class="meta">Effective Date: March 30, 2026 &nbsp;|&nbsp; Developer: KK StudioX</p>
   </div>
 
   <!-- 1. Overview -->
@@ -130,6 +130,13 @@
         <div class="item-body">
           <div class="item-label">Gameplay Data</div>
           <div class="item-detail">Puzzle completion times, difficulty level, daily streak count, and score data are stored locally on your device and, for leaderboard entries, uploaded to our Firebase Firestore database under your anonymous ID.</div>
+        </div>
+      </li>
+      <li>
+        <span class="icon">🏅</span>
+        <div class="item-body">
+          <div class="item-label">Achievement Data</div>
+          <div class="item-detail">Daily Challenge medal counts (Gold, Silver, Bronze), streak milestone badge counts, and streak freeze balance are stored locally on your device only. This data is not linked to your identity and is deleted when you uninstall the App.</div>
         </div>
       </li>
       <li>
@@ -161,7 +168,7 @@
         <span class="icon">🎁</span>
         <div class="item-body">
           <div class="item-label">Referral / Invite Code</div>
-          <div class="item-detail">If you tap "Share App", a short invite code derived from your anonymous user ID is registered in our Firestore database. This code is not linked to any personally identifiable information. If a new player enters your code, a temporary claim record is stored until the bonus hint is collected, after which it is permanently deleted.</div>
+          <div class="item-detail">If you tap "Share App", a short invite code derived from your anonymous user ID is registered in our Firestore database. This code is not linked to any personally identifiable information. If a new player enters your code, a temporary claim record is stored until the streak freeze is collected, after which it is permanently deleted.</div>
         </div>
       </li>
     </ul>
@@ -173,7 +180,7 @@
     <ul>
       <li>To provide core gameplay: saving your progress, best times, and daily streak locally.</li>
       <li>To operate the global leaderboard: your anonymous ID, display name, and completion time are stored in Firestore so other players can see rankings.</li>
-      <li>To power the invite system: if you share the app, your invite code is stored in Firestore solely to credit you with a bonus hint when a friend installs and enters your code.</li>
+      <li>To power the invite system: if you share the app, your invite code is stored in Firestore solely to credit you with a streak freeze when a friend installs and enters your code.</li>
       <li>To improve the App: aggregated, anonymised crash and performance data helps us fix bugs.</li>
       <li>To serve and measure advertisements: advertising identifiers are passed to Google AdMob to show you relevant ads and measure whether ads are effective.</li>
       <li>We do not sell your personal data to third parties.</li>
@@ -188,7 +195,7 @@
     <div class="card">
       <h3>Google Firebase</h3>
       <div class="card-services">Firebase Authentication (Anonymous), Cloud Firestore</div>
-      <div class="card-purpose">Anonymous sign-in; storing leaderboard and daily puzzle data; referral invite codes and temporary claim records (deleted automatically after a bonus hint is collected).</div>
+      <div class="card-purpose">Anonymous sign-in; storing leaderboard and daily puzzle data; referral invite codes and temporary claim records (deleted automatically after a streak freeze is collected).</div>
       <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Privacy Policy ↗</a>
     </div>
 
@@ -224,7 +231,7 @@
     <ul>
       <li>Local data (best times, streaks, saved games) is stored on your device and deleted when you uninstall the App.</li>
       <li>Leaderboard entries in Firestore are retained while the App is active. You may request deletion by contacting us (see Section 9).</li>
-      <li>Referral invite codes in Firestore are retained for as long as the App is active. Temporary referral claim records are deleted automatically as soon as the referrer collects their bonus hint.</li>
+      <li>Referral invite codes in Firestore are retained for as long as the App is active. Temporary referral claim records are deleted automatically as soon as the referrer collects their streak freeze.</li>
       <li>Anonymous auth UIDs in Firebase are retained until the associated account is deleted. Uninstalling the App does not automatically delete the Firebase record; contact us to request removal.</li>
       <li>AdMob data retention is governed by Google's own policies.</li>
     </ul>
